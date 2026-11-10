@@ -8,29 +8,13 @@ I enjoy building developer tools, AI-powered applications, and products that com
 
 ## 📌 Pinned 
 
-Open Source I'm Contributing to,
+Working on Motify,
 
 ### <img src="https://raw.githubusercontent.com/COPPSARY/Motify/main/public/logo.svg" width="28" height="28" />  Motify
 
-AI tool that makes SaaS explainers and launch videos.
+An AI-powered tool that lets businesses, agencies, and marketing teams create animated ads, product videos, and explainers
 
-Repository:
-[Motify](https://github.com/COPPSARY/Motify) | [motify.video](https://github.com/COPPSARY/motify.video)
-
-### <img src="https://github.com/COPPSARY/Broryat-Website/blob/main/public/branding/logo.png" width="28" height="28" />  Broryat
-
-AI-powered Telegram bot that detects scams, phishing, and malware in Khmer and English, backed by VirusTotal and interchangeable AI providers.
-
-Repository:
-[Broryat Bot](https://github.com/COPPSARY/broryat-bot) | [Broryat Website](https://github.com/COPPSARY/Broryat-Website) | [Broryat Agent Harness](https://github.com/COPPSARY/broryat-agents-harness)
-
-### <img src="https://github.com/COPPSARY/subshell/blob/main/assets/app-icon.svg" width="28" height="28" />  subshell
-
-subshell a workspace that coordinates your AI agents
-
-Repository:
-[subshell](https://github.com/COPPSARY/subshell)
-
+[motify.video](https://motify.video)
 
 ---
 
