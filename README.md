@@ -2,19 +2,7 @@
 
 Software developer based in Phnom Penh, Cambodia.
 
-I enjoy building developer tools, AI-powered applications, and products that combine engineering with design. My interests include software engineering, artificial intelligence, cybersecurity, and creative coding.
-
----
-
-## 📌 Pinned 
-
-Working on Motify,
-
-### <img src="https://raw.githubusercontent.com/COPPSARY/Motify/main/public/logo.svg" width="28" height="28" />  Motify
-
-An AI-powered tool that lets businesses, agencies, and marketing teams create animated ads, product videos, and explainers
-
-[motify.video](https://motify.video)
+I build and break things, I am also a founder.
 
 ---
 
