@@ -1,3 +1,5 @@
+<img src="./hero-1280.webp" width="100%" alt="Cam" />
+
 # HI, I'm Reaksa
 
 Software developer based in Phnom Penh, Cambodia.
