@@ -2,7 +2,7 @@
 
 # HI, I'm Reaksa
 
-Software developer based in Phnom Penh, Cambodia.
+Software developer in Phnom Penh, Cambodia.
 
 I build and break things, I am also a founder.
 
